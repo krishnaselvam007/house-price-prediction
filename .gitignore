@@ -1,0 +1,72 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── ML artifacts ─────────────────────────────────────────────────────────────
+models/*.joblib
+models/*.pkl
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.bin
+# Keep the placeholder
+!models/.gitkeep
+
+# ── Data ──────────────────────────────────────────────────────────────────────
+data/*.csv
+data/*.xlsx
+data/*.json
+data/*.parquet
+data/*.feather
+data/*.zip
+data/*.tar.gz
+# Keep the placeholder
+!data/.gitkeep
+
+# Generated tree / dot files
+*.dot
+*.png
+
+# ── OS / editor noise ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Test / coverage ───────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
